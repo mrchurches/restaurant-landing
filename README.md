@@ -40,3 +40,5 @@ npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000).
+
+Deploy: [restaurant-landing-fawn.vercel.app](https://restaurant-landing-fawn.vercel.app/)
